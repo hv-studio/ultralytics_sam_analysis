@@ -1,0 +1,188 @@
+{
+  "suites": {
+    "sam3": {
+      "model_family": "sam3",
+      "environment": {
+        "python": "3.12.12",
+        "torch": "2.10.0+cu128",
+        "cuda_runtime": "12.8",
+        "gpu_name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+        "gpu_total_memory_gb": 11.57,
+        "cudnn_enabled": true,
+        "allow_tf32_matmul": true,
+        "allow_tf32_cudnn": true
+      },
+      "video_path": "./examples/demo_vehicle.mp4",
+      "warmup_frames": 5,
+      "runs": 3,
+      "cases": {
+        "official_fp32": {
+          "status": "ok",
+          "aggregate": {
+            "case": "official_fp32",
+            "model_family": "sam3",
+            "runs": 3,
+            "frame_count": 11,
+            "video_width": 1280,
+            "video_height": 720,
+            "preprocess_ms_per_frame": 22.5278,
+            "inference_ms_per_frame": 151.193,
+            "postprocess_ms_per_frame": 0.0562,
+            "e2e_ms_per_frame": 174.0527,
+            "fps": 5.7479,
+            "prompt_ms": 133.2721,
+            "peak_vram_mb": 4687.748
+          },
+          "runs": [
+            {
+              "case": "official_fp32",
+              "model_family": "sam3",
+              "video_path": "./examples/demo_vehicle.mp4",
+              "frame_count": 11,
+              "video_width": 1280,
+              "video_height": 720,
+              "preprocess_ms": 297.0515,
+              "inference_ms": 1663.2356,
+              "postprocess_ms": 0.6381,
+              "e2e_ms": 1964.2249,
+              "prompt_ms": 133.0141,
+              "peak_vram_mb": 4687.748,
+              "preprocess_ms_per_frame": 27.0047,
+              "inference_ms_per_frame": 151.2032,
+              "postprocess_ms_per_frame": 0.058,
+              "e2e_ms_per_frame": 178.5659,
+              "fps": 5.6002
+            },
+            {
+              "case": "official_fp32",
+              "model_family": "sam3",
+              "video_path": "./examples/demo_vehicle.mp4",
+              "frame_count": 11,
+              "video_width": 1280,
+              "video_height": 720,
+              "preprocess_ms": 245.3217,
+              "inference_ms": 1665.0358,
+              "postprocess_ms": 0.5725,
+              "e2e_ms": 1913.8858,
+              "prompt_ms": 133.5801,
+              "peak_vram_mb": 4687.748,
+              "preprocess_ms_per_frame": 22.302,
+              "inference_ms_per_frame": 151.3669,
+              "postprocess_ms_per_frame": 0.052,
+              "e2e_ms_per_frame": 173.9896,
+              "fps": 5.7475
+            },
+            {
+              "case": "official_fp32",
+              "model_family": "sam3",
+              "video_path": "./examples/demo_vehicle.mp4",
+              "frame_count": 11,
+              "video_width": 1280,
+              "video_height": 720,
+              "preprocess_ms": 201.0433,
+              "inference_ms": 1661.0992,
+              "postprocess_ms": 0.6429,
+              "e2e_ms": 1865.6297,
+              "prompt_ms": 133.2223,
+              "peak_vram_mb": 4687.748,
+              "preprocess_ms_per_frame": 18.2767,
+              "inference_ms_per_frame": 151.009,
+              "postprocess_ms_per_frame": 0.0584,
+              "e2e_ms_per_frame": 169.6027,
+              "fps": 5.8961
+            }
+          ]
+        },
+        "official_bf16": {
+          "status": "ok",
+          "aggregate": {
+            "case": "official_bf16",
+            "model_family": "sam3",
+            "runs": 3,
+            "frame_count": 11,
+            "video_width": 1280,
+            "video_height": 720,
+            "preprocess_ms_per_frame": 18.6358,
+            "inference_ms_per_frame": 151.2114,
+            "postprocess_ms_per_frame": 0.0559,
+            "e2e_ms_per_frame": 170.2287,
+            "fps": 5.8761,
+            "prompt_ms": 134.0784,
+            "peak_vram_mb": 5318.3442
+          },
+          "runs": [
+            {
+              "case": "official_bf16",
+              "model_family": "sam3",
+              "video_path": "./examples/demo_vehicle.mp4",
+              "frame_count": 11,
+              "video_width": 1280,
+              "video_height": 720,
+              "preprocess_ms": 248.3639,
+              "inference_ms": 1663.4259,
+              "postprocess_ms": 0.5679,
+              "e2e_ms": 1917.371,
+              "prompt_ms": 135.7009,
+              "peak_vram_mb": 5318.3442,
+              "preprocess_ms_per_frame": 22.5785,
+              "inference_ms_per_frame": 151.2205,
+              "postprocess_ms_per_frame": 0.0516,
+              "e2e_ms_per_frame": 174.3065,
+              "fps": 5.737
+            },
+            {
+              "case": "official_bf16",
+              "model_family": "sam3",
+              "video_path": "./examples/demo_vehicle.mp4",
+              "frame_count": 11,
+              "video_width": 1280,
+              "video_height": 720,
+              "preprocess_ms": 182.9093,
+              "inference_ms": 1665.6949,
+              "postprocess_ms": 0.5909,
+              "e2e_ms": 1852.1386,
+              "prompt_ms": 133.4543,
+              "peak_vram_mb": 5318.3442,
+              "preprocess_ms_per_frame": 16.6281,
+              "inference_ms_per_frame": 151.4268,
+              "postprocess_ms_per_frame": 0.0537,
+              "e2e_ms_per_frame": 168.3762,
+              "fps": 5.9391
+            },
+            {
+              "case": "official_bf16",
+              "model_family": "sam3",
+              "video_path": "./examples/demo_vehicle.mp4",
+              "frame_count": 11,
+              "video_width": 1280,
+              "video_height": 720,
+              "preprocess_ms": 183.7082,
+              "inference_ms": 1660.8554,
+              "postprocess_ms": 0.687,
+              "e2e_ms": 1848.039,
+              "prompt_ms": 133.08,
+              "peak_vram_mb": 5318.3442,
+              "preprocess_ms_per_frame": 16.7007,
+              "inference_ms_per_frame": 150.9869,
+              "postprocess_ms_per_frame": 0.0625,
+              "e2e_ms_per_frame": 168.0035,
+              "fps": 5.9523
+            }
+          ]
+        },
+        "ultralytics_taskmap_fp32": {
+          "status": "error",
+          "error_type": "OutOfMemoryError",
+          "error": "CUDA out of memory. Tried to allocate 22.00 MiB. GPU 0 has a total capacity of 11.57 GiB of which 55.12 MiB is free. Including non-PyTorch memory, this process has 9.66 GiB memory in use. Of the allocated memory 8.87 GiB is allocated by PyTorch, and 572.58 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+          "traceback": "Traceback (most recent call last):\n  File \"./benchmark_sam_trackers.py\", line 818, in run_suite\n    case.warmup(warmup_frames)\n  File \"./benchmark_sam_trackers.py\", line 652, in warmup\n    self._run_frames(max_frames=warmup_frames)\n  File \"./benchmark_sam_trackers.py\", line 689, in _run_frames\n    preds = self.predictor.inference(im, bboxes=[SAM2_BOX.tolist()])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/predict.py\", line 205, in inference\n    return self.prompt_inference(im, bboxes, points, labels, masks, multimask_output)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/predict.py\", line 233, in prompt_inference\n    features = self.get_im_features(im) if self.features is None else self.features\n               ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/predict.py\", line 768, in get_im_features\n    backbone_out = self.model.forward_image(im)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/modules/sam.py\", line 1125, in forward_image\n    backbone_out = self.image_encoder.forward_image_sam2(img_batch)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/sam3/vl_combiner.py\", line 112, in forward_image_sam2\n    xs = self.vision_backbone.trunk(samples)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1776, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1787, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/sam3/vitdet.py\", line 526, in forward\n    x = blk(x)\n        ^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1776, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1787, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/sam3/vitdet.py\", line 303, in forward\n    x = self.ls1(self.attn(x))\n                 ^^^^^^^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1776, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1787, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/sam3/vitdet.py\", line 187, in forward\n    q, k = self._apply_rope(q, k)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/sam3/vitdet.py\", line 165, in _apply_rope\n    return apply_rotary_enc(q, k, freqs_cis=self.freqs_cis.to(q.device))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/modules/utils.py\", line 208, in apply_rotary_enc\n    xq_out = torch.view_as_real(xq_ * freqs_cis).flatten(3)\n                                ~~~~^~~~~~~~~~~\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 22.00 MiB. GPU 0 has a total capacity of 11.57 GiB of which 55.12 MiB is free. Including non-PyTorch memory, this process has 9.66 GiB memory in use. Of the allocated memory 8.87 GiB is allocated by PyTorch, and 572.58 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"
+        },
+        "ultralytics_taskmap_fp16": {
+          "status": "error",
+          "error_type": "OutOfMemoryError",
+          "error": "CUDA out of memory. Tried to allocate 22.00 MiB. GPU 0 has a total capacity of 11.57 GiB of which 59.12 MiB is free. Including non-PyTorch memory, this process has 9.65 GiB memory in use. Of the allocated memory 9.01 GiB is allocated by PyTorch, and 422.98 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+          "traceback": "Traceback (most recent call last):\n  File \"./benchmark_sam_trackers.py\", line 818, in run_suite\n    case.warmup(warmup_frames)\n  File \"./benchmark_sam_trackers.py\", line 652, in warmup\n    self._run_frames(max_frames=warmup_frames)\n  File \"./benchmark_sam_trackers.py\", line 689, in _run_frames\n    preds = self.predictor.inference(im, bboxes=[SAM2_BOX.tolist()])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/predict.py\", line 205, in inference\n    return self.prompt_inference(im, bboxes, points, labels, masks, multimask_output)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/predict.py\", line 233, in prompt_inference\n    features = self.get_im_features(im) if self.features is None else self.features\n               ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/predict.py\", line 768, in get_im_features\n    backbone_out = self.model.forward_image(im)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/modules/sam.py\", line 1125, in forward_image\n    backbone_out = self.image_encoder.forward_image_sam2(img_batch)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/sam3/vl_combiner.py\", line 112, in forward_image_sam2\n    xs = self.vision_backbone.trunk(samples)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1776, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1787, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/sam3/vitdet.py\", line 526, in forward\n    x = blk(x)\n        ^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1776, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1787, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/sam3/vitdet.py\", line 303, in forward\n    x = self.ls1(self.attn(x))\n                 ^^^^^^^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1776, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./.venv/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1787, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/sam3/vitdet.py\", line 187, in forward\n    q, k = self._apply_rope(q, k)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/sam3/vitdet.py\", line 165, in _apply_rope\n    return apply_rotary_enc(q, k, freqs_cis=self.freqs_cis.to(q.device))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"./ultralytics/ultralytics/models/sam/modules/utils.py\", line 208, in apply_rotary_enc\n    xq_out = torch.view_as_real(xq_ * freqs_cis).flatten(3)\n                                ~~~~^~~~~~~~~~~\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 22.00 MiB. GPU 0 has a total capacity of 11.57 GiB of which 59.12 MiB is free. Including non-PyTorch memory, this process has 9.65 GiB memory in use. Of the allocated memory 9.01 GiB is allocated by PyTorch, and 422.98 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "environment": {
+    "python": "3.12.12",
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu_name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "gpu_total_memory_gb": 11.57,
+    "cudnn_enabled": true,
+    "allow_tf32_matmul": true,
+    "allow_tf32_cudnn": true
+  },
+  "loading_probe": {
+    "requested_weight": "weights/sam2.1_hiera_tiny.pt",
+    "supported_alias_weight": "weights/sam2.1_t.pt",
+    "official_name_load": {
+      "status": "error",
+      "error_type": "FileNotFoundError",
+      "error": "weights/sam2.1_hiera_tiny.pt is not a supported SAM model. Available models are: \n dict_keys(['sam_h.pt', 'sam_l.pt', 'sam_b.pt', 'mobile_sam.pt', 'sam2_t.pt', 'sam2_s.pt', 'sam2_b.pt', 'sam2_l.pt', 'sam2.1_t.pt', 'sam2.1_s.pt', 'sam2.1_b.pt', 'sam2.1_l.pt'])"
+    },
+    "alias_load": {
+      "status": "ok",
+      "predictor_class": "SAM2Predictor"
+    }
+  },
+  "routing_probe": {
+    "predict_with_box": {
+      "predictor_class": "SAM2Predictor",
+      "frame_detection_counts_first_11_frames": [
+        1,
+        4,
+        4,
+        5,
+        4,
+        8,
+        6,
+        4,
+        11,
+        9,
+        6
+      ],
+      "interpretation": "Frame 0 uses the box prompt; later frames fall back to segment-all because prompts are popped once."
+    },
+    "track_with_box": {
+      "predictor_class": "SAM2Predictor",
+      "tracker_backend": "botsort",
+      "with_reid": false,
+      "frame_detection_counts_first_11_frames": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        4,
+        6,
+        4,
+        4,
+        6,
+        5
+      ],
+      "frame_track_ids_first_11_frames": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          10,
+          11
+        ],
+        [
+          1,
+          2,
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          1,
+          2,
+          10,
+          11
+        ],
+        [
+          1,
+          2,
+          11,
+          12
+        ],
+        [
+          1,
+          2,
+          16,
+          17,
+          18,
+          12
+        ],
+        [
+          1,
+          2,
+          16,
+          17,
+          12
+        ]
+      ],
+      "interpretation": "High-level track() is SAM2Predictor plus BoT-SORT; it is not routed to SAM2VideoPredictor."
+    }
+  },
+  "highlevel_track_benchmarks": {
+    "fp32_default": {
+      "half": false,
+      "runs": 3,
+      "aggregate": {
+        "fps": 0.5128945276129847,
+        "fps_std": 0.01094808182438392,
+        "e2e_ms_per_frame": 1950.6066666667307,
+        "e2e_ms_per_frame_std": 41.60880565004243,
+        "preprocess_ms_per_frame": 3.2905784548457824,
+        "preprocess_ms_per_frame_std": 0.29814470570228235,
+        "inference_ms_per_frame": 1929.0799579074232,
+        "inference_ms_per_frame_std": 39.327329378266555,
+        "postprocess_ms_per_frame": 0.3529031810378938,
+        "postprocess_ms_per_frame_std": 0.030547893337315318,
+        "tracker_overhead_ms_per_frame": 17.88322712342382,
+        "tracker_overhead_ms_per_frame_std": 1.9806527790198276,
+        "peak_vram_mb": 2709.80517578125,
+        "peak_vram_mb_std": 0.0
+      },
+      "run_metrics": [
+        {
+          "fps": 0.49966362869365727,
+          "e2e_ms_per_frame": 2001.34639099997,
+          "preprocess_ms_per_frame": 3.602986270297234,
+          "inference_ms_per_frame": 1977.2328228189674,
+          "postprocess_ms_per_frame": 0.35892272452739155,
+          "tracker_overhead_ms_per_frame": 20.151659186178055,
+          "peak_vram_mb": 2709.80517578125
+        },
+        {
+          "fps": 0.5125459101006835,
+          "e2e_ms_per_frame": 1951.0447362726236,
+          "preprocess_ms_per_frame": 3.379601821176369,
+          "inference_ms_per_frame": 1929.106107359985,
+          "postprocess_ms_per_frame": 0.3869418168588626,
+          "tracker_overhead_ms_per_frame": 18.172085274603557,
+          "peak_vram_mb": 2709.80517578125
+        },
+        {
+          "fps": 0.5264740440446134,
+          "e2e_ms_per_frame": 1899.4288727275984,
+          "preprocess_ms_per_frame": 2.8891472730637444,
+          "inference_ms_per_frame": 1880.9009435433175,
+          "postprocess_ms_per_frame": 0.3128450017274273,
+          "tracker_overhead_ms_per_frame": 15.325936909489842,
+          "peak_vram_mb": 2709.80517578125
+        }
+      ],
+      "example_track_ids_first_11_frames": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          10,
+          11
+        ],
+        [
+          1,
+          2,
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          1,
+          2,
+          10,
+          11
+        ],
+        [
+          1,
+          2,
+          11,
+          12
+        ],
+        [
+          1,
+          2,
+          16,
+          17,
+          19,
+          12
+        ],
+        [
+          1,
+          2,
+          16,
+          17,
+          12
+        ]
+      ]
+    },
+    "fp16": {
+      "half": true,
+      "runs": 3,
+      "aggregate": {
+        "fps": 0.9784859240354762,
+        "fps_std": 0.015755690838306004,
+        "e2e_ms_per_frame": 1022.2493471823824,
+        "e2e_ms_per_frame_std": 16.28611518537586,
+        "preprocess_ms_per_frame": 3.064434273365998,
+        "preprocess_ms_per_frame_std": 0.38224557850080515,
+        "inference_ms_per_frame": 1000.8758046659005,
+        "inference_ms_per_frame_std": 15.037992142782043,
+        "postprocess_ms_per_frame": 0.333578242465261,
+        "postprocess_ms_per_frame_std": 0.03299818719998991,
+        "tracker_overhead_ms_per_frame": 17.975530000650465,
+        "tracker_overhead_ms_per_frame_std": 1.61227041340098,
+        "peak_vram_mb": 1461.6845703125,
+        "peak_vram_mb_std": 1.2374368670764582
+      },
+      "run_metrics": [
+        {
+          "fps": 1.00062226742955,
+          "e2e_ms_per_frame": 999.3781195464015,
+          "preprocess_ms_per_frame": 2.6136441817718814,
+          "inference_ms_per_frame": 979.6127206368096,
+          "postprocess_ms_per_frame": 0.2962844552133571,
+          "tracker_overhead_ms_per_frame": 16.855470272606578,
+          "peak_vram_mb": 1462.5595703125
+        },
+        {
+          "fps": 0.9696198914219569,
+          "e2e_ms_per_frame": 1031.3319774550937,
+          "preprocess_ms_per_frame": 3.0314521850827574,
+          "inference_ms_per_frame": 1011.1569830002157,
+          "postprocess_ms_per_frame": 0.3279310913057998,
+          "tracker_overhead_ms_per_frame": 16.815611178489316,
+          "peak_vram_mb": 1459.9345703125
+        },
+        {
+          "fps": 0.9652156132549218,
+          "e2e_ms_per_frame": 1036.037944545652,
+          "preprocess_ms_per_frame": 3.5482064532433553,
+          "inference_ms_per_frame": 1011.8577103606764,
+          "postprocess_ms_per_frame": 0.3765191808766262,
+          "tracker_overhead_ms_per_frame": 20.2555085508555,
+          "peak_vram_mb": 1462.5595703125
+        }
+      ],
+      "example_track_ids_first_11_frames": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          10,
+          11
+        ],
+        [
+          1,
+          2,
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          1,
+          2,
+          10,
+          11
+        ],
+        [
+          1,
+          2,
+          11,
+          12
+        ],
+        [
+          1,
+          2,
+          16,
+          17,
+          18,
+          12
+        ],
+        [
+          1,
+          2,
+          16,
+          17,
+          12
+        ]
+      ]
+    }
+  },
+  "official_speed_reference": {
+    "status": "ok",
+    "aggregate": {
+      "case": "official_vos_bf16",
+      "model_family": "sam2",
+      "runs": 3,
+      "frame_count": 11,
+      "video_width": 1280,
+      "video_height": 720,
+      "preprocess_ms_per_frame": 21.3666,
+      "inference_ms_per_frame": 27.8946,
+      "postprocess_ms_per_frame": 0.0906,
+      "e2e_ms_per_frame": 49.6122,
+      "fps": 20.6439,
+      "prompt_ms": 5.2326,
+      "peak_vram_mb": 680.1372
+    }
+  },
+  "semantic_validation": {
+    "reference": "official_sam2_bf16_tracker",
+    "first_track_id": 1,
+    "best_match_per_frame": {
+      "0": {
+        "track_id": 1,
+        "iou": 0.9193086039447226
+      },
+      "1": {
+        "track_id": 1,
+        "iou": 0.005903230625734371
+      },
+      "2": {
+        "track_id": 1,
+        "iou": 0.0033832066985877737
+      },
+      "3": {
+        "track_id": 1,
+        "iou": 0.00024974820467888934
+      },
+      "4": {
+        "track_id": 1,
+        "iou": 0.003786215978928885
+      },
+      "5": {
+        "track_id": 1,
+        "iou": 0.0
+      },
+      "6": {
+        "track_id": 1,
+        "iou": 0.0
+      },
+      "7": {
+        "track_id": 1,
+        "iou": 0.0
+      },
+      "8": {
+        "track_id": 1,
+        "iou": 0.0
+      },
+      "9": {
+        "track_id": 1,
+        "iou": 0.0
+      },
+      "10": {
+        "track_id": 1,
+        "iou": 0.0
+      }
+    },
+    "persistent_track_iou_per_frame": {
+      "0": 0.9193086039447226,
+      "1": 0.005903230625734371,
+      "2": 0.0033832066985877737,
+      "3": 0.00024974820467888934,
+      "4": 0.003786215978928885,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "10": 0.0
+    },
+    "persistent_track_mean_iou": 0.08478463685933205,
+    "persistent_track_min_iou": 0.0
+  },
+  "comparison": {
+    "official_vos_bf16_fps": 20.6439,
+    "official_vos_bf16_e2e_ms_per_frame": 49.6122,
+    "highlevel_track_fp16_fps": 0.9784859240354762,
+    "highlevel_track_fp16_e2e_ms_per_frame": 1022.2493471823824,
+    "official_is_faster_by_x_fps": 21.097799664670013,
+    "highlevel_is_slower_by_x_latency": 20.604797755035705
+  }
+}
